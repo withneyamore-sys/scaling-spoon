@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PATHFIT WEBSITE</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif; /* Fixed typo from 'ariel' to 'Arial' */
+            background: linear-gradient(135deg, #ff9a9e, #fecfef, #a8edea, #fed6e3); /* More vibrant, colorful gradient */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            animation: backgroundShift 10s ease-in-out infinite; /* Creative animation for background */
+        }
+
+        @keyframes backgroundShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        header {
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #ffeaa7, #dda0dd); /* Added more colors for vibrancy */
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            font-size: 2.7em;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            border-radius: 20px;
+            margin: 20px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="rgba(255,255,255,0.1)"/></svg>') repeat;
+            opacity: 0.3;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        section {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9); /* Semi-transparent for creativity */
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border: 2px solid #ff6b6b; /* Added colorful border */
+            transition: transform 0.3s ease; /* Hover effect */
+        }
+
+        section:hover {
+            transform: scale(1.02);
+        }
+
+        h2 {
+            color: #ff6b6b;
+            border-bottom: 3px solid #4ecdc4;
+            padding-bottom: 10px;
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h1 {
+            color: #ff6b6b;
+            text-align: center;
+            font-size: 2em;
+            margin: 20px 0;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 10px 0;
+            padding: 15px;
+            background: linear-gradient(90deg, #f6f6f6, #e8f5e8); /* Gradient for list items */
+            border-left: 5px solid #4ecdc4;
+            border-radius: 10px;
+            transition: background 0.3s ease;
+        }
+
+        li:hover {
+            background: linear-gradient(90deg, #ffeaa7, #fab1a0); /* Colorful hover */
+        }
+
+        img {
+            max-width: 200%;
+            height: 300px; /* Fixed invalid height, set to 200px for better display */
+            border-radius: 8px;
+            margin: 10px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        .benefits, .proper-way, .importance {
+            background: linear-gradient(45deg, #e8f5e8, #d4edda); /* Enhanced gradient */
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+            font-size: 21px;
+            border: 1px solid #28a745;
+            color: #155724;
+        }
+
+        footer {
+            text-align: center; /* Changed to center for better design */
+            padding: 20px;
+            background: linear-gradient(45deg, #333, #555, #777); /* Gradient for footer */
+            color: #ff69b4; /* Hot pink for vibrancy */
+            margin-top: 20px;
+            border-radius: 15px 15px 0 0;
+            box-shadow: 0 -4px 8px rgba(0,0,0,0.1);
+        }
+
+        .creative-text {
+            font-style: italic;
+            color: #ff6b6b;
+            font-size: 22px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        /* Additional creative elements */
+        .section-icon {
+            font-size: 2em;
+            color: #4ecdc4;
+            margin-bottom: 10px;
+        }
+
+        /* For lists in sections */
+        ol {
+            padding-left: 20px;
+        }
+
+        ol li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        PATHFIT: Welcome to the exercise wonderland!
+    </header>
+
+    <section id="intro">
+        <div class="section-icon"></div>
+        <h2>Welcome to this pathfit page!</h2>
+        <p class="creative-text">Dive into the world of exercise where aerobic exercise and anaerobic, and general workouts build your empire of health! Whether you're a cardio queen or a strength sultan, this guide has got you covered. Let's pump up the fun and exercise!</p>
+    </section>
+
+    <section id="what-is-exercise">
+        <div class="section-icon"></div>
+        <h2>What is exercise?</h2>
+        <p class="creative-text">Exercise is physical activity performed to improve or maintain health and fitness through structured movements that enhance bodily functions.<br>Primary Purpose Of Exercise:</p>
+        <ol class="creative-text">
+            <li>Health Maintenance<br>-Prevents chronic diseases (diabetes, heart disease)<br>-Strengthens immune system</li>
+            <li>Performance Enhancement<br>-Builds muscle strength and endurance<br>-Improves flexibility and balance</li>
+            <li>Rehabilitation<br>-Aids recovery from injuries or surgeries<br>-Manages chronic pain</li>
+            <li>Mental Wellness<br>-Reduces stress and anxiety<br>-Boosts mood through endorphin release</li>
+        </ol>
+    </section>
+
+    <section id="physical-benefits">
+        <div class="section-icon"></div>
+        <h2>Physical Benefits</h2>
+        <ol class="creative-text">
+            <li>Cardiovascular Health<br>-Aerobic exercises (e.g., running, swimming) improve heart and function.</li>
+            <li>Weight Management<br>-Burns calories and increases metabolism.</li>
+            <li>Bone Density<br>-Weight-bearing exercise (e.g., walking, lifting) strengthen bones.</li>
+        </ol>
+    </section>
+
+    <section id="mental-benefits">
+        <div class="section-icon"></div>
+        <h2>Mental Benefits</h2>
+        <ol class="creative-text">
+            <li>Cognitive Function<br>- Enhances memory and focus.</li>
+            <li>Mood Regulation<br>-Releases serotonin and dopamine to combat depression.</li>
+            <li>Sleep Quality<br>- Promotes deeper, restorative sleep.</li>
+        </ol>
+    </section>
+
+    <section id="aerobic">
+        <div class="section-icon"></div>
+        <h2>Aerobic Exercises: Oxygen-Powered Adventures!</h2>
+        <p class="creative-text">Aerobic exercise, also known as cardio, is physical activity of relatively low to high intensity that relies primarily on the aerobic energy-generating process. "Aerobic" means "relating to, involving, or requiring oxygen," and refers to the use of oxygen to adequately meet energy demands during exercise via aerobic metabolism. Generally, it's performed at a moderate level of intensity over a sustained period of time. Here are 10 examples:</p>
+        <ul>
+            <li><strong>RUNNING:</strong> <img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/aerobic/482558685_9247472791998331_1061312234486916550_n.jpg"> <div class="benefits">Improves cardiovascular health and stamina.</div> <div class="proper-way">Start with a warm-up, maintain good posture, and breathe steadily.</div> <div class="importance">Boosts mood and reduces stress.</div></li>
+            <li><strong>CYCLING:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/aerobic/474487027_624240133296768_5654132414385196626_n.jpg"> <div class="benefits">Strengthens legs and heart.</div> <div class="proper-way">Adjust seat height, wear a helmet, and pedal smoothly.</div> <div class="importance">Eco-friendly and joint-friendly exercise.</div></li>
+            <li><strong>SWIMMING:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/aerobic/590285706_1144469534434262_7115785613884650249_n.jpg"> <div class="benefits">Full-body workout with low impact.</div> <div class="proper-way">Use proper strokes, breathe rhythmically.</div> <div class="importance">Great for all ages and abilities.</div></li>
+            <li><strong>BRISK WALKING:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/aerobic/566469230_795948336656431_7783813215568239308_n.jpg"> <div class="benefits">Easy on joints, improves circulation.</div> <div class="proper-way">Swing arms, keep pace steady.</div> <div class="importance">Accessible daily activity.</div></li>
+            <li><strong>DANCING:</strong> <img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/aerobic/589831168_1164048942578974_7226562073436666717_n.jpg"> <div class="benefits">Fun way to burn calories.</div> <div class="proper-way">Follow rhythms, stay hydrated.</div> <div class="importance">Enhances coordination and joy.</div></li>
+            <li><strong>ROWING:</strong> <img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/aerobic/676a2f50-e1fe-459f-92b2-4019c516445f.jpg"> <div class="benefits">Targets back and arms.</div> <div class="proper-way">Maintain straight back, pull evenly.</div> <div class="importance">Builds endurance quietly.</div></li>
+            <li><strong>JUMPING ROPE:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/aerobic/491014562_1025640562502991_6719125457619837734_n.gif"> <div class="benefits">High-intensity cardio.</div> <div class="proper-way">Land softly, keep rhythm.</div> <div class="importance">Improves agility.</div></li>
+            <li><strong>AEROBIC CLASSIC (ZUMBA):</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/aerobic/d9936e4a-37c0-41c0-8791-b942ff2fdabd.jpg"> <div class="benefits">Social and motivating.</div> <div class="proper-way">Follow instructor, modify as needed.</div> <div class="importance">Community-driven fitness.</div></li>
+            <li><strong>ELLIPTICAL TRAINING (MACHINE-BASED GLIDING):</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/aerobic/df006136-4787-491a-9dad-cedea30da0ae.jpg"> <div class="benefits">Low-impact cardio.</div> <div class="proper-way">Hold handles, stride smoothly.</div> <div class="importance">Gym-friendly option.</div></li>
+            <li><strong>HIKING:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/aerobic/588218189_855432403538441_8955240260101056199_n.jpg"> <div class="benefits">Nature's cardio boost.</div> <div class="proper-way">Wear sturdy shoes, pace yourself.</div> <div class="importance">Mental health benefits from outdoors.</div></li>
+        </ul>
+    </section>
+
+    <section id="anaerobic">
+        <div class="section-icon"></div>
+        <h2>Anaerobic Exercises: Power Bursts Unleashed!</h2>
+        <p class="creative-text">Anaerobic exercise is a type of exercise that breaks down glucose for energy without using oxygen. "Anaerobic" means "without oxygen." These activities are short in duration and high in intensity. Because your body's demand for oxygen exceeds the oxygen supply, you rely on energy sources stored in your muscles. Here are 10 examples:</p>
+        <ul>
+            <li><strong>WEIGHTLIFTING:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/anaerobic/a3dd9672-ef45-4933-b5bf-bac51a568a73.jpg"> <div class="benefits">Builds muscle mass and strength.</div> <div class="proper-way">Warm up, use correct form, breathe out on exertion.</div> <div class="importance">Increases bone density.</div></li>
+            <li><strong>SPRINTING:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/anaerobic/ef729950-2773-4410-9321-2a87c44e169b.jpg"> <div class="benefits">Boosts speed and power.</div> <div class="proper-way">Explosive starts, controlled landings.</div> <div class="importance">Enhances athletic performance.</div></li>
+            <li><strong>PUSH-UPS:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/anaerobic/aa92807c-6eea-459f-a15b-9ed38de1e6ce.jpg"> <div class="benefits">Strengthens upper body.</div> <div class="proper-way">Keep body straight, lower slowly.</div> <div class="importance">No equipment needed.</div></li>
+            <li><strong>SQUATS:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/anaerobic/81ab5370-eef5-4b4a-8672-4c5c2c3b6a1d.jpg"> <div class="benefits">Targets legs and glutes.</div> <div class="proper-way">Feet shoulder-width, descend with control.</div> <div class="importance">Improves mobility.</div></li>
+            <li><strong>DEADLIFTS:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/anaerobic/739e446f-b796-4ffb-b47b-a78aff5ad3d2.jpg"> <div class="benefits">Full-body strength.</div> <div class="proper-way">Hinge at hips, keep back straight.</div> <div class="importance">Functional fitness.</div></li>
+            <li><strong>BURPEES:</strong> <img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/anaerobic/6aeff149-7d2f-4367-929a-69542bd4ca94.jpg"> <div class="benefits">High-calorie burn.</div> <div class="proper-way">Squat, kick back, jump up.</div> <div class="importance">Total body workout.</div></li>
+            <li><strong>PLANKS:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/anaerobic/60d3f152-e8ac-48d7-bd76-3c3438b5ac65.jpg"> <div class="benefits">Core stability.</div> <div class="proper-way">Elbows under shoulders, engage abs.</div> <div class="importance">Prevents back pain.</div></li>
+            <li><strong>BOX JUMPS:</strong> <img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/anaerobic/9282a66c-98ba-4b7a-9626-b09aab0b9c2e.jpg"> <div class="benefits">Explosive power.</div> <div class="proper-way">Land softly, step down safely.</div> <div class="importance">Builds agility.</div></li>
+            <li><strong>PULL-UPS:</strong> <img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/anaerobic/2a0873e6-c09a-435f-9dac-a932334d8d03.jpg"> <div class="benefits">Back and arm strength.</div> <div class="proper-way">Grip bar, pull chin over.</div> <div class="importance">Improves posture.</div></li>
+<li><strong>HIGH-INTENSITY INTERVAL  TRAINING (HIIT):</strong> <img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/anaerobic/8e5b6b5a-eaea-4666-afe8-f966940447a9.jpg"> <div class="benefits">Efficient fat burning.</div> <div class="proper-way">Alternate high and low intensity.</div> <div class="importance">Time-saving fitness.</div></li>
+        </ul>
+    </section>
+
+    <section id="general">
+        <h2>General Exercises: The All-Star Mix!</h2>
+        <p class="creative-text">General exercises blend cardio, strength, and flexibility for overall wellness. It is any bodily activity that enhances or maintains physical fitness and overall health and wellness. It encompasses a wide variety of movements and activities, and it doesn't necessarily need to be structured or intense. The key is that it invloves physical exertion beyond your normal daily routine.  Here are 10 examples:</p>
+        <ul>
+            <li><strong>YOGA:</strong> <img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/execise gen,/c84fcc2d-4446-4932-b088-badb03e71497.jpg"> <div class="benefits">Improves flexibility and mindfulness.</div> <div class="proper-way">Breathe deeply, hold poses steadily.</div> <div class="importance">Reduces anxiety.</div></li>
+            <li><strong>PILATES:</strong> <img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/execise gen,/a51bbb7c-5be9-4ef4-85b9-37e8c9cd4b89.jpg"> <div class="benefits">Strengthens core and posture.</div> <div class="proper-way">Control movements, engage abs.</div> <div class="importance">Injury prevention.</div></li>
+            <li><strong>STRETCHING:</strong> <img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/execise gen,/540c97cd-1bd7-4110-8962-7add36527db7.jpg"> <div class="benefits">Increases range of motion.</div> <div class="proper-way">Hold stretches 20-30 seconds.</div> <div class="importance">Aids recovery.</div></li>
+            <li><strong>WALKING:</strong> <img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/execise gen,/1552bab2-d6a8-4f49-838b-b1afa9cff90f.jpg"> <div class="benefits">Low-impact cardio.</div> <div class="proper-way">Maintain upright posture.</div> <div class="importance">Daily health habit.</div></li>
+            <li><strong>RESISTANCE BANDS:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/execise gen,/63aace2b-7df0-467d-89a3-dea620f5b9be.jpg"> <div class="benefits">Builds strength portably.</div> <div class="proper-way">Anchor securely, pull steadily.</div> <div class="importance">Versatile for home use.</div></li>
+            <li><strong>KICKBOXING:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/execise gen,/ba88c6a7-3c28-46bf-a0e6-dc924826d667.jpg"> <div class="benefits">Cardio and self-defense.</div> <div class="proper-way">Protect hands, follow combos.</div> <div class="importance">Stress relief.</div></li>
+            <li><strong>BODYWEIGHT CIRCUITS (NO-EQUIPMENT ROUTINES):</strong> <img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/execise gen,/8f2480f7-f2e3-4106-bf5b-4a7d0e7f9ff7.jpg"> <div class="benefits">Full-body conditioning.</div> <div class="proper-way">Rest between sets.</div> <div class="importance">Accessible anywhere.</div></li>
+            <li><strong>TAI CHI:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/execise gen,/10e33151-3676-460c-a3ea-1db105ad3786.jpg"> <div class="benefits">Balance and calm.</div> <div class="proper-way">Move gracefully, focus on flow.</div> <div class="importance">Mind-body connection.</div></li>
+            <li><strong>CROSSFIT:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/execise gen,/3248b5f4-5798-466f-a8da-4f4a8f7ab0e6.jpg"> <div class="benefits">High-intensity variety.</div> <div class="proper-way">Scale to ability, prioritize form.</div> <div class="importance">Community and challenge.</div></li>
+            <li><strong>MEDITATION WITH MOVEMENT:</strong><img src="C:/Users/Admin/Desktop/ITC/New folder/PATHFIT PROJECT/execise gen,/4a607587-dcd3-40ec-bf1e-f3b5b8bb0329.jpg"> <div class="benefits">Mental and physical harmony.</div> <div class="proper-way">Combine breath with motion.</div> <div class="importance">Holistic wellness.</div></li>
+        </ul>
+    </section>
+
+    <section id="overall-benefits">
+        <h2>Benefits of Exercise: Why Sweat is Sweet!</h2>
+        <p>Exercise offers significant benefits for physical and mental well-being. Regular physical activity reduces the risk of chronic diseases.It improves mental health by reducing stress, anxiety, and symptoms of depression,  and boosts cognitive function. Exercise also aids in weight management, increases energy levels, and promotes better sleep. Overall, incorporating regular exercise into your routine enhances quality of life and promotes longevity. </p>
+    </section>
+
+    <section id="proper-way">
+        <h2>Proper Way of Doing Exercises: Safety First, Fun Always!</h2>
+        <p>Always consult your doctor first, then warm up with light cardio and dynamic stretching. Maintain correct form to avoid injuries, and listen to your body, stopping if you feel pain. Cool down with static stretching and stay hydrated. Make exercise enjoyable by choosing activties you like, varying  your workouts, and setting realistics goals.</p>
+    </section>
+
+    <section id="importance">
+        <h2>Importance of Exercise: Fuel Your Fire!</h2>
+        <p >Exercise is essential for overall health, offering immediate and long-term benefits. Its significantly reduces the risk of chronic diseases like heart disease, diabetes, and cancer while strengthening the heart, lungs, and immune system. Regular physical activity improves mental health by alleviating stress, anxiety, and depression through endorphin release and enhances cognitive function, including memory and focus. It aids in weight management, builds muscle and bone strength(preventing osteoporosis), and boosts energy levels and sleep quality. Exercise also combats sedentary  lifestyles linked to modern habits, lowering risks of obesity and metabolic disorders. Even small amounts of activity, such as brisk walking, yield benefits. The World Health Organization recommends at  least 150 minutes of moderate intensity exercise weekly to maintain health, improve longevity, and enhance quality of life at every age.  </p>
+    </section>
+
+    
+<section id><h1>THANK YOU SO MUCH!!!</h1></section>
+      <p class="creative-text">  GROUP 5</p><ul class="creative-text"><li>SUBMITTED BY:<br> DOZA, WINA M.<br> GABON, NATALIE<br> GABION, APRIL MAE<br> GALVES, JENELYN<br>ENOLPE KIER CARLOS</li></ul>
+    
+</body>
+</html>
+
